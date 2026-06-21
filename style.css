@@ -221,3 +221,29 @@ header p {
 .hidden {
   display: none;
 }
+
+footer {
+  padding: 15px 25px;
+  background-color: var(--light);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+#items-left {
+  color: var(--gray);
+}
+
+#clear-completed {
+  background: none;
+  border: none;
+  color: var(--gray);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#clear-completed:hover {
+  color: var(--danger);
+}
