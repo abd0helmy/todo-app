@@ -180,7 +180,7 @@ header p {
   transition: all 0.2s ease;
 }
 
-.todo-item-text.completed .todo-item-text {
+.todo-item.completed .todo-item-text {
   text-decoration: line-through;
   color: var(--gray);
 }
